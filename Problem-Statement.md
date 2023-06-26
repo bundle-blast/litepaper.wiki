@@ -9,7 +9,7 @@ Creators and projects face their own set of frictions when organizing giveaways.
 For participants, the experience is no better. Scams from projects failing to send promised assets are common, and the magic of giveaways fades once winners are revealed in a simple tweet. The potential joy of receiving a surprise gift is lost when the recipient knows exactly what they're getting. There's no personalized message from the creator, no meaningful engagement from the project.
 
 
-## The future
+## A tokenized future
 
 As NFTs evolve and real-world assets are increasingly tokenized, there's a clear demand for a reliable platform to securely transfer tokens in a zero-trust environment.
 
