@@ -1,1 +1,1 @@
-Welcome to the litepaper wiki!
+hi 🙋‍♂️ welcome to the Bundle Blast's litepaper!
