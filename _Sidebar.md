@@ -2,7 +2,7 @@
 
 ## Overwiew
 
-### [🙋‍♂️ Problem Statement](https://github.com/bundle-blast/litepaper/wiki/Problem-Statement)
+### [🙋‍♂️ Background](https://github.com/bundle-blast/litepaper/wiki/Background)
 
 #### [The user hurdles](https://github.com/bundle-blast/litepaper/wiki/Problem-Statement#the-user-hurdles)
 
