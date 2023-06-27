@@ -4,11 +4,11 @@
 
 ### [🙋‍♂️ Background](https://github.com/bundle-blast/litepaper/wiki/Background)
 
-#### [The user hurdles](https://github.com/bundle-blast/litepaper/wiki/Problem-Statement#the-user-hurdles)
+#### [The user hurdles](https://github.com/bundle-blast/litepaper/wiki/Background#the-user-hurdles)
 
-#### [A tokenized future](https://github.com/bundle-blast/litepaper/wiki/Problem-Statement#a-tokenized-future)
+#### [A tokenized future](https://github.com/bundle-blast/litepaper/wiki/Background#a-tokenized-future)
 
-#### [Market Metrics](https://github.com/bundle-blast/litepaper/wiki/Problem-Statement#market-metrics)
+#### [Market Metrics](https://github.com/bundle-blast/litepaper/wiki/Background#market-metrics)
 
 ### [💡 Solution Overwiew](https://github.com/bundle-blast/litepaper/wiki/Solution-Overview)
 
